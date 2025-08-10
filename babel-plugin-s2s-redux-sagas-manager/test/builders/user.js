@@ -1,0 +1,2 @@
+let getCoinsRequest;
+let getPokemonRequest
