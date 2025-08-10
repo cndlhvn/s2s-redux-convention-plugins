@@ -1,0 +1,29 @@
+{
+  "name": "babel-plugin-s2s-redux-actions-manager",
+  "version": "0.0.1",
+  "description": "manage redux actions",
+  "license": "MIT",
+  "scripts": {
+    "build": "babel src --out-dir lib",
+    "test": "node test.js test/builders/user.js",
+    "all": "babel src --out-dir lib; node test.js test/builders/user.js"
+  },
+  "engines": {
+    "node": ">=6"
+  },
+  "main": "lib/index.js",
+  "files": [
+    "lib"
+  ],
+  "dependencies": {
+    "babel-file": "^1.0.2",
+    "babel-preset-es2015": "^6.24.1",
+    "babel-types": "^6.26.0",
+    "globby": "^7.0.0",
+    "s2s-utils": "^0.4.2"
+  },
+  "devDependencies": {
+    "babel-core": "^6.26.0",
+    "babel-generator": "^6.26.0"
+  }
+}
