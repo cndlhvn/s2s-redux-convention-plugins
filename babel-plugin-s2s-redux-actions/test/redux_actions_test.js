@@ -1,0 +1,2 @@
+searchPokemon
+getPokemonRequest
